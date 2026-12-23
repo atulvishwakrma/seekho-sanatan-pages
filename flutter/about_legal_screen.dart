@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'legal_webview_screen.dart';
 
 // ---------------------------------------------------------------------------
-// Module A (hosted legal pages) â€” About & Legal hub screen
+// Module A (hosted legal pages) — About & Legal hub screen
 //
 // Dependencies (pubspec.yaml), current Flutter 3.47+:
 //   material_ui: ^1.14.0
@@ -51,7 +51,7 @@ class LegalPagesConfig {
   static const List<LegalDocument> documents = <LegalDocument>[
     LegalDocument(
       title: 'Privacy Policy',
-      subtitle: 'What we collect and donâ€™t collect, local data, and your DPDP rights.',
+      subtitle: 'What we collect and don’t collect, local data, and your DPDP rights.',
       path: privacyPath,
       icon: Icons.privacy_tip_outlined,
     ),
@@ -70,7 +70,7 @@ class LegalPagesConfig {
     ),
     LegalDocument(
       title: 'Copyright & IP Policy',
-      subtitle: 'Public-domain scriptures and the Appâ€™s original work.',
+      subtitle: 'Public-domain scriptures and the App’s original work.',
       path: copyrightPath,
       icon: Icons.copyright_rounded,
     ),
@@ -348,7 +348,7 @@ class _HeaderCard extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           Text(
-            'Clear answers about privacy, content, copyright, and support â€” '
+            'Clear answers about privacy, content, copyright, and support — '
             'readable on any screen.',
             style: text.bodyMedium?.copyWith(
               color: const Color(0xFFFFF0DC),
