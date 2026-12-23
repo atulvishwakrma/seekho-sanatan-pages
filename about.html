@@ -647,6 +647,16 @@ code {
   line-height: 1;
 }
 
+.summary-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .summary-copy {
   min-width: 0;
 }
@@ -1493,7 +1503,12 @@ body[data-analytics="off"] .summary-item div > .analytics-on {
       <h3>At a glance</h3>
       <ul class="summary-grid">
         <li class="summary-item">
-          <span class="summary-icon" aria-hidden="true">â—‰</span>
+          <span class="summary-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="7"></circle>
+              <path d="M12 8v4l3 2"></path>
+            </svg>
+          </span>
           <div class="summary-copy">
             <strong>No account needed</strong>
             <span>Open the App and learn without signing up or sharing your identity.</span>
