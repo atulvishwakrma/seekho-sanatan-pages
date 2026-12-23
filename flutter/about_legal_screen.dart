@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'legal_webview_screen.dart';
 
 // ---------------------------------------------------------------------------
-// Module A (hosted legal pages) — About & Legal hub screen
+// Module A (hosted legal pages) â€” About & Legal hub screen
 //
 // Dependencies (pubspec.yaml), current Flutter 3.47+:
 //   material_ui: ^1.14.0
@@ -38,7 +38,7 @@ class LegalPagesConfig {
   /// Format: `https://<username>.github.io/<repository>`
   /// No trailing slash, no `index.html`, no placeholder text.
   static const String baseUrl =
-      'https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME';
+      'https://atulvishwakrma.github.io/seekho-sanatan-pages';
 
   static const String privacyPath = 'privacy.html';
   static const String termsPath = 'terms.html';
@@ -51,7 +51,7 @@ class LegalPagesConfig {
   static const List<LegalDocument> documents = <LegalDocument>[
     LegalDocument(
       title: 'Privacy Policy',
-      subtitle: 'What we collect and don’t collect, local data, and your DPDP rights.',
+      subtitle: 'What we collect and donâ€™t collect, local data, and your DPDP rights.',
       path: privacyPath,
       icon: Icons.privacy_tip_outlined,
     ),
@@ -70,7 +70,7 @@ class LegalPagesConfig {
     ),
     LegalDocument(
       title: 'Copyright & IP Policy',
-      subtitle: 'Public-domain scriptures and the App’s original work.',
+      subtitle: 'Public-domain scriptures and the Appâ€™s original work.',
       path: copyrightPath,
       icon: Icons.copyright_rounded,
     ),
@@ -319,7 +319,7 @@ class _HeaderCard extends StatelessWidget {
               border: Border.all(color: const Color(0x66FFD28D), width: 1.5),
             ),
             child: const Text(
-              'ॐ',
+              'à¥',
               style: TextStyle(
                 color: Color(0xFFFFE2B8),
                 fontSize: 28,
@@ -348,7 +348,7 @@ class _HeaderCard extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           Text(
-            'Clear answers about privacy, content, copyright, and support — '
+            'Clear answers about privacy, content, copyright, and support â€” '
             'readable on any screen.',
             style: text.bodyMedium?.copyWith(
               color: const Color(0xFFFFF0DC),
