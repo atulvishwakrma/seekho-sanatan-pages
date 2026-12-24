@@ -1435,7 +1435,15 @@ body[data-analytics="off"] .summary-item div > .analytics-on {
 
 /* Logo asset */
 .brand-mark { object-fit: contain; padding: 3px; background: transparent !important; border: 0 !important; box-shadow: none; }
-.hub-medallion { object-fit: contain; padding: 8px; }  </style>
+.hub-medallion { object-fit: contain; padding: 8px; }
+body { isolation: isolate; }
+body::before, body::after { content:""; position:fixed; z-index:-1; border-radius:50%; pointer-events:none; contain:strict; }
+body::before { width:460px; height:460px; top:-245px; right:-235px; opacity:.13; background: radial-gradient(circle,transparent 0 19%,rgba(180,116,34,.34) 19.5% 20.5%,transparent 21%),repeating-conic-gradient(from 8deg,rgba(180,116,34,.28) 0 2deg,transparent 2deg 15deg); border:1px solid rgba(180,116,34,.22); animation:devotional-mandala 110s linear infinite; }
+body::after { width:300px; height:300px; left:-190px; bottom:-170px; opacity:.09; background:radial-gradient(circle,transparent 0 26%,rgba(217,107,20,.36) 26.5% 27.5%,transparent 28%),repeating-conic-gradient(from 22deg,rgba(217,107,20,.30) 0 2deg,transparent 2deg 18deg); animation:devotional-mandala-reverse 140s linear infinite; }
+body > * { position:relative; z-index:1; }
+@keyframes devotional-mandala { to { transform:rotate(360deg); } }
+@keyframes devotional-mandala-reverse { to { transform:rotate(-360deg); } }
+  </style>
 </head>
 <body data-admob="off" data-analytics="off">
 <a class="skip-link" href="#main-content">Skip to main content</a>
